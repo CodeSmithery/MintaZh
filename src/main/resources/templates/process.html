@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Process</title>
+</head>
+<body>
+
+<h1>Kovács Szabolcs - EBKILY</h1>
+<p><b>Name:</b> <span th:text="${name}"></span></p>
+<p><b>Height:</b> <span th:text="${height}"></span></p>
+<p><b>Weight:</b> <span th:text="${weight}"></span></p>
+<p><b>City:</b> <span th:text="${city}"></span></p>
+<p><b>Gender:</b> <span th:text="${gender}"></span></p>
+
+<p><b>Languages:</b></p>
+<ul>
+    <li th:each="lang : ${other}" th:text="${lang}"></li>
+</ul>
+
+<p><b>Comment:</b></p>
+<p th:text="${comment}"></p>
+<a href="http://localhost:3000/urlap">Vissza az űrlapra</a>
+</body>
+</html>
