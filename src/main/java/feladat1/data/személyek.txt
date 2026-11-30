@@ -1,0 +1,6 @@
+név;cím;település;kor;magasság;súly
+Kovács Ferenc;Kecskemét;35;182;78.3
+Nagy Tibor;Debrecen;27;178;73.4
+Kovács Éva;Szeged;32;179;82.7
+
+
