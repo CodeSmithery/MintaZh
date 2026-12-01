@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Dolgozók</title>
+</head>
+<body>
+
+<h2>Kovács Szabolcs - EBKILY</h2>
+
+<a href="/uj">Új dolgozó</a>
+
+<table border="1">
+
+    <tr>
+        <th>ID</th>
+        <th>Név</th>
+        <th>Cím</th>
+        <th>Kor</th>
+        <th>Művelet</th>
+    </tr>
+
+    <tr th:each="d : ${dolgozok}">
+        <td th:text="${d.id}"></td>
+        <td th:text="${d.nev}"></td>
+        <td th:text="${d.cim}"></td>
+        <td th:text="${d.kor}"></td>
+
+        <td>
+            <a th:href="@{/edit/{id}(id=${d.id})}">
+                Szerkeszt
+            </a>
+
+            <a th:href="@{/torol/{id}(id=${d.id})}">
+                Törlés
+            </a>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>

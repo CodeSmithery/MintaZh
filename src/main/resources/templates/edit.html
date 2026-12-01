@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Szerkesztés</title>
+</head>
+<body>
+
+<h2>Dolgozó szerkesztése</h2>
+
+<form th:action="@{/ment}"
+      th:object="${dolgozo}"
+      method="post">
+
+    <input type="hidden" th:field="*{id}">
+
+    Név:
+    <input type="text" th:field="*{nev}">
+    <br><br>
+
+    Cím:
+    <input type="text" th:field="*{cim}">
+    <br><br>
+
+    Kor:
+    <input type="number" th:field="*{kor}">
+    <br><br>
+
+    <button type="submit">
+        Mentés
+    </button>
+
+</form>
+
+</body>
+</html>
